@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>منعم ورنا | دعوة خطوبة</title>
+<meta name="description" content="بكل الحب ندعوكم لمشاركتنا فرحة خطوبة منعم ورنا، الجمعة 11 ديسمبر 2026.">
+<meta property="og:title" content="منعم ورنا | دعوة خطوبة">
+<meta property="og:description" content="الجمعة 11 ديسمبر 2026 · بحضوركم تكتمل فرحتنا">
+<meta name="theme-color" content="#413226">
+<link rel="preload" href="assets/preloader-poster.webp" as="image">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="reference.css"><link rel="stylesheet" href="style.css">
+<script type="module" src="script.js"></script>
+</head>
+<body class="locked">
+<div class="preloader" id="preloader">
+ <video id="opening" src="assets/preloader.mp4" poster="assets/preloader-poster.webp" muted playsinline preload="auto" aria-hidden="true"></video>
+ <button id="open" class="opening-button" type="button"><span>اضغط لفتح الباب</span></button>
+</div>
+<main id="site" hidden>
+ <section class="hero" id="hero">
+  <video class="hero__video" id="heroVideo" src="assets/hero.mp4" poster="assets/preloader-poster.webp" muted playsinline loop preload="metadata" aria-hidden="true"></video>
+  <div class="hero__overlay"></div><div class="hero__vignette"></div><div class="hero__fade-bottom"></div>
+  <div class="hero__content">
+   <p class="hero__eyebrow">بكل الحب ندعوكم لحضور</p>
+   <p class="engagement-label">حفل خطوبتنا</p>
+   <h1 lang="en" dir="ltr"><span data-name="groomEnglish"></span><small>&amp;</small><span data-name="brideEnglish"></span></h1>
+   <p class="hero__invite">فرحة جديدة… وبداية حكاية جميلة</p>
+   <p class="event-date" data-date></p>
+   <a class="scroll-link" href="#countdown">تفاصيل الدعوة</a>
+  </div>
+ </section>
+ <section class="celebration" id="countdown" aria-labelledby="celebration-title">
+  <img class="floral floral-start" src="assets/floral-right.webp" alt="" aria-hidden="true">
+  <img class="floral floral-end" src="assets/floral-left.webp" alt="" aria-hidden="true">
+  <div class="celebration-inner">
+   <figure class="portrait"><img src="assets/couple.png" alt="منعم ورنا" width="960" height="1280" loading="lazy"></figure>
+   <div class="celebration-copy">
+    <p class="blessing">بسم الله الرحمن الرحيم</p>
+    <h2 id="celebration-title"><span data-name="groom"></span> <span class="amp">و</span> <span data-name="bride"></span></h2>
+    <p class="invitation-text" data-invitation></p>
+    <div class="countdown">
+     <p class="countdown-label">بنعدّ اللحظات لفرحتنا</p>
+     <div class="cd-strip" dir="rtl">
+      <div class="cd-block"><span class="cd-num" data-unit="days">00</span><span class="cd-lbl">يوم</span></div>
+      <div class="cd-block"><span class="cd-num" data-unit="hours">00</span><span class="cd-lbl">ساعة</span></div>
+      <div class="cd-block"><span class="cd-num" data-unit="minutes">00</span><span class="cd-lbl">دقيقة</span></div>
+      <div class="cd-block"><span class="cd-num" data-unit="seconds">00</span><span class="cd-lbl">ثانية</span></div>
+     </div>
+     <p class="date-caption" data-date></p>
+    </div>
+    <button id="replay" type="button">افتحوا الدعوة من جديد</button>
+   </div>
+  </div>
+ </section>
+</main>
+<audio id="music" src="assets/music.mp4" preload="none" loop></audio>
+</body></html>

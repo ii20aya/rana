@@ -1,0 +1,77 @@
+[hidden]{display:none!important}
+:root{--font-arabic:"Amiri",serif}
+body{font-family:"Amiri",serif;font-weight:400}
+button,a{-webkit-tap-highlight-color:transparent}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid #b2885c;outline-offset:5px}
+.preloader{z-index:20}
+.opening-button{position:absolute;inset:0;border:0;background:linear-gradient(transparent 65%,#21170b24);display:flex;align-items:flex-end;justify-content:center;padding:0 22px max(9svh,48px);text-align:center;color:#fff0d4;z-index:3}
+.opening-button span{font:400 clamp(17px,4vw,21px)/1.7 "Amiri",serif;text-shadow:0 2px 8px #211409}
+.preloader.started .opening-button{opacity:0;pointer-events:none;transition:opacity .5s}
+.preloader.fade-out{opacity:0;pointer-events:none;transition:opacity .9s}
+.hero{height:100svh;min-height:650px}
+.hero__content{font-family:"Amiri",serif;padding:80px 20px 65px}
+.hero__eyebrow{font:400 19px/1.7 "Amiri",serif;letter-spacing:0}
+.engagement-label{font-size:25px;color:#f6e4c8;margin-top:12px}
+.hero h1{display:grid;justify-items:center;gap:1px;font:400 clamp(55px,13vw,82px)/.98 "Italianno",Georgia,serif;color:#edddbd;margin:24px 0;text-shadow:0 2px 20px #22160966}
+.hero h1 small{font:400 clamp(21px,5vw,28px)/1.25 Georgia,serif;color:#d2b78d;margin:7px 0}
+.hero__invite{font:400 clamp(18px,4.5vw,23px)/1.7 "Amiri",serif;letter-spacing:0}
+.event-date{font-size:23px;color:#fff0d6;margin-top:28px}
+.scroll-link{display:inline-block;margin-top:30px;color:#f5e2c4;text-underline-offset:7px;font-size:17px}
+@media(max-width:380px){.hero{min-height:600px}.hero h1{font-size:57px}.hero__content{padding-block:75px 45px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+
+.hero__content{gap:.35rem}
+.hero__eyebrow{color:#e8dfce;font-size:18px}
+.engagement-label{font:400 22px/1.5 "Amiri",serif;color:#e3cfab;margin-top:8px}
+.hero__invite{color:#e9e0d0;font-size:clamp(17px,4.3vw,21px)}
+.event-date{color:#f2e6ce;font-size:21px;margin-top:21px}
+.scroll-link{color:#d4bc96;font-size:16px;margin-top:24px}
+@media(max-height:700px){.hero__content{padding-block:45px}.hero h1{font-size:57px;margin-block:17px}.event-date{margin-top:13px}.scroll-link{margin-top:15px}}
+
+:root{--font-arabic:"IBM Plex Sans Arabic",Tahoma,sans-serif}
+body{font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif}
+.opening-button span,.hero__content,.hero__eyebrow,.engagement-label,.hero__invite{font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif}
+.hero__eyebrow{font-size:16px;line-height:1.8}
+.engagement-label{font-size:21px;font-weight:400}
+.hero__invite{font-size:17px;line-height:1.8}
+.event-date,.scroll-link{font-size:16px}
+.celebration{position:relative;isolation:isolate;overflow:hidden;min-height:100svh;display:grid;align-items:center;padding:clamp(30px,5vw,65px) 24px;background:radial-gradient(ellipse at 12% 18%,#e6d7c655,transparent 43%),#f7f3ed;color:#544739}
+.celebration-inner{position:relative;z-index:1;width:min(100%,950px);margin:auto;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(30px,5vw,75px)}
+.portrait{width:min(100%,350px);margin:auto;padding:8px;border:1px solid #bd9e7977;border-radius:180px 180px 16px 16px;background:#fffcf6;box-shadow:0 18px 50px #5e45351a}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:170px 170px 10px 10px}
+.celebration-copy{text-align:center;min-width:0}
+.blessing{font-size:14px;line-height:1.8;color:#9b8266}
+.celebration h2{font:500 clamp(26px,4vw,34px)/1.5 "IBM Plex Sans Arabic",Tahoma,sans-serif;color:#634d38;margin:12px 0 15px}
+.amp{font-weight:400;font-size:.64em;color:#a68b6a;margin-inline:6px}
+.invitation-text{font:400 17px/1.95 "IBM Plex Sans Arabic",Tahoma,sans-serif;max-width:360px;margin:auto;color:#766655;text-wrap:pretty}
+.countdown{margin-top:27px}
+.countdown-label{font-size:14px;color:#92795c}
+.cd-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:330px;margin:17px auto 13px}
+.cd-block{min-width:0;display:grid;justify-items:center;gap:5px}
+.cd-num{font:400 clamp(28px,4vw,40px)/1.15 "Cormorant Garamond",Georgia,serif;color:#796040;font-variant-numeric:tabular-nums}
+.cd-lbl{font:400 13px/1.5 "IBM Plex Sans Arabic",Tahoma,sans-serif;letter-spacing:0;text-transform:none}
+.date-caption{font-size:14px;line-height:1.8;color:#92795c}
+#replay{margin-top:24px;border:0;border-bottom:1px solid #c6b295;background:transparent;border-radius:0;padding:5px 0;color:#8e795e;font:400 13px/1.6 "IBM Plex Sans Arabic",Tahoma,sans-serif}
+.floral{position:absolute;z-index:0;pointer-events:none;width:clamp(120px,22vw,240px);opacity:.52;will-change:transform}
+.floral-start{top:-30px;inset-inline-start:-65px;transform:translateY(var(--flower-shift,0px)) rotate(14deg)}
+.floral-end{bottom:-35px;inset-inline-end:-65px;transform:translateY(calc(var(--flower-shift,0px) * -1)) rotate(-22deg)}
+@media(max-width:650px){
+ .celebration{padding:30px 22px 27px;min-height:100svh}
+ .celebration-inner{grid-template-columns:1fr;gap:19px}
+ .portrait{width:min(64vw,230px);padding:6px;border-radius:150px 150px 14px 14px}
+ .portrait img{max-height:30svh;aspect-ratio:3/4;object-position:50% 38%;border-radius:145px 145px 8px 8px}
+ .blessing{font-size:12px}
+ .celebration h2{font-size:26px;margin:7px 0 10px}
+ .invitation-text{font-size:15px;line-height:1.85;max-width:320px}
+ .countdown{margin-top:18px}
+ .cd-strip{margin:11px auto 9px;max-width:280px}
+ .cd-num{font-size:31px}
+ .date-caption{font-size:13px}
+ #replay{font-size:12px;margin-top:17px}
+ .floral{width:140px;opacity:.42}
+ .floral-start{inset-inline-start:-54px;top:110px}
+ .floral-end{inset-inline-end:-57px;bottom:18px}
+}
+@media(prefers-reduced-motion:reduce){.floral{transform:none;will-change:auto}}
