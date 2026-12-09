@@ -1,6 +1,6 @@
 export const invitation = {
- groom: 'منعم',
- groomEnglish: 'Monem',
+ groom: 'عبدو',
+ groomEnglish: 'abdo',
  brideEnglish: 'Rana',
  bride: 'رنا',
  date: '2026-12-11T00:00:00+02:00',
