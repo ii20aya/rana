@@ -46,17 +46,17 @@ body{font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif}
 .celebration h2{font:500 clamp(26px,4vw,34px)/1.5 "IBM Plex Sans Arabic",Tahoma,sans-serif;color:#634d38;margin:12px 0 15px}
 .amp{font-weight:400;font-size:.64em;color:#a68b6a;margin-inline:6px}
 .invitation-text{font:400 17px/1.95 "IBM Plex Sans Arabic",Tahoma,sans-serif;max-width:360px;margin:auto;color:#766655;text-wrap:pretty}
-.countdown{margin-top:27px}
+.engagement-countdown{margin-top:27px}
 .countdown-label{font-size:14px;color:#92795c}
-.cd-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:330px;margin:17px auto 13px}
-.cd-block{min-width:0;display:grid;justify-items:center;gap:5px}
-.cd-num{font:400 clamp(28px,4vw,40px)/1.15 "Cormorant Garamond",Georgia,serif;color:#796040;font-variant-numeric:tabular-nums}
-.cd-lbl{font:400 13px/1.5 "IBM Plex Sans Arabic",Tahoma,sans-serif;letter-spacing:0;text-transform:none}
+.timer-grid{width:100%;padding:0;display:grid;align-items:start;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:330px;margin:17px auto 13px}
+.timer-unit{min-width:0;padding:0;position:relative;display:grid;justify-items:center;gap:5px}
+.timer-value{font:400 clamp(28px,4vw,40px)/1.15 "Cormorant Garamond",Georgia,serif;color:#796040;font-variant-numeric:tabular-nums;direction:ltr;white-space:nowrap}
+.timer-label{font:400 13px/1.5 "IBM Plex Sans Arabic",Tahoma,sans-serif;letter-spacing:0;text-transform:none}
 .date-caption{font-size:14px;line-height:1.8;color:#92795c}
 #replay{margin-top:24px;border:0;border-bottom:1px solid #c6b295;background:transparent;border-radius:0;padding:5px 0;color:#8e795e;font:400 13px/1.6 "IBM Plex Sans Arabic",Tahoma,sans-serif}
-.floral{position:absolute;z-index:0;pointer-events:none;width:clamp(120px,22vw,240px);opacity:.52;will-change:transform}
-.floral-start{top:-30px;inset-inline-start:-65px;transform:translateY(var(--flower-shift,0px)) rotate(14deg)}
-.floral-end{bottom:-35px;inset-inline-end:-65px;transform:translateY(calc(var(--flower-shift,0px) * -1)) rotate(-22deg)}
+.floral{position:absolute;z-index:0;pointer-events:none;width:clamp(180px,25vw,280px);opacity:.62;will-change:transform}
+.floral-start{top:-28px;inset-inline-start:-52px;transform:translateY(var(--flower-shift,0px)) rotate(14deg)}
+.floral-end{bottom:-28px;inset-inline-end:-52px;transform:translateY(calc(var(--flower-shift,0px) * -1)) rotate(-22deg)}
 @media(max-width:650px){
  .celebration{padding:30px 22px 27px;min-height:100svh}
  .celebration-inner{grid-template-columns:1fr;gap:19px}
@@ -65,13 +65,17 @@ body{font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif}
  .blessing{font-size:12px}
  .celebration h2{font-size:26px;margin:7px 0 10px}
  .invitation-text{font-size:15px;line-height:1.85;max-width:320px}
- .countdown{margin-top:18px}
- .cd-strip{margin:11px auto 9px;max-width:280px}
- .cd-num{font-size:31px}
+ .engagement-countdown{margin-top:18px}
+ .timer-grid{margin:11px auto 9px;max-width:280px}
+ .timer-value{font-size:31px}
  .date-caption{font-size:13px}
  #replay{font-size:12px;margin-top:17px}
- .floral{width:140px;opacity:.42}
- .floral-start{inset-inline-start:-54px;top:110px}
- .floral-end{inset-inline-end:-57px;bottom:18px}
+ .floral{width:190px;opacity:.58}
+ .floral-start{inset-inline-start:-60px;top:-25px}
+ .floral-end{inset-inline-end:-60px;bottom:-20px}
 }
 @media(prefers-reduced-motion:reduce){.floral{transform:none;will-change:auto}}
+
+.hero h1 small{font-size:clamp(17px,4vw,23px);font-style:italic;line-height:1.4;margin-block:8px}
+.engagement-countdown{display:block}
+.timer-label{display:block;white-space:nowrap}
