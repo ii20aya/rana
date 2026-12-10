@@ -79,3 +79,6 @@ body{font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif}
 .hero h1 small{font-size:clamp(17px,4vw,23px);font-style:italic;line-height:1.4;margin-block:8px}
 .engagement-countdown{display:block}
 .timer-label{display:block;white-space:nowrap}
+
+.hero h1{max-width:100%;width:min(100%,620px)}
+.hero h1 [data-name="groomEnglish"]{font-size:clamp(43px,11vw,72px);line-height:1.15;white-space:nowrap}
